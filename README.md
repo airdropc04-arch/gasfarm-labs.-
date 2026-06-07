@@ -9,3 +9,4 @@
 
 **Wave 2 Deadline**: Oct 8, 2025 15:55 WIB  
 **Status**: Prototype live, Sepolia deploy before deadline
+Wave 2 submission locked: Oct 8 2025 12:34 WIB

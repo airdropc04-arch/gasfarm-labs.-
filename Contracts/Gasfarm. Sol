@@ -1,0 +1,11 @@
+// SPDX-License-Identifier: MIT
+pragma solidity ^0.8.20;
+
+contract GasFarm {
+    event GasSaved(uint256 gasPrice);
+    
+    function autoCompound() external {
+        require(tx.gasprice < 1 gwei, "Wait for cheap gas window");
+        emit GasSaved(tx.gasprice);
+    }
+}
